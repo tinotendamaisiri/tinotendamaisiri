@@ -122,11 +122,11 @@ Explored tabular data augmentation techniques to improve HR analytics accuracy:
 
 ## 📈 GitHub Stats
 
-![Tino's GitHub stats](https://github-readme-stats.vercel.app/api?username=tinotendamaisiri&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub profile](https://raw.githubusercontent.com/tinotendamaisiri/tinotendamaisiri/main/profile-summary-card-output/radical/0-profile-details.svg)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tinotendamaisiri&theme=github)
+![GitHub stats](https://raw.githubusercontent.com/tinotendamaisiri/tinotendamaisiri/main/profile-summary-card-output/radical/3-stats.svg) ![Productive time](https://raw.githubusercontent.com/tinotendamaisiri/tinotendamaisiri/main/profile-summary-card-output/radical/4-productive-time.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tinotendamaisiri&layout=compact&theme=radical&hide_border=true)
+![Repos per language](https://raw.githubusercontent.com/tinotendamaisiri/tinotendamaisiri/main/profile-summary-card-output/radical/1-repos-per-language.svg) ![Most commit language](https://raw.githubusercontent.com/tinotendamaisiri/tinotendamaisiri/main/profile-summary-card-output/radical/2-most-commit-language.svg)
 
 ## 📈 LeetCode Stats
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Tinotenda_Maisiri?theme=dark&font=Inter)

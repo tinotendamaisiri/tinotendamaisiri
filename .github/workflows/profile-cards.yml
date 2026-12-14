@@ -1,0 +1,19 @@
+# Builds the GitHub stats cards in this repo every day, so the profile never
+# depends on the shared public stats servers (they hit GitHub's rate limits and
+# show "Something went wrong" / broken images).
+name: Profile stats cards
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
